@@ -7,14 +7,15 @@ description: "Fruit is a dependency injection framework for C++, loosely inspire
 third_party {
   license_type: NOTICE
   last_upgrade_date {
-    year: 2025
-    month: 12
-    day: 29
+    year: 2026
+    month: 7
+    day: 20
   }
   homepage: "https://github.com/google/fruit"
   identifier {
     type: "Git"
     value: "https://github.com/google/fruit.git"
-    version: "45cc0583a170bc29a41e02e10911b1dee699c60c"
+    version: "092cea3f1408ff20e26334db203a923c581506ba"
+    closest_version: "v3.7.1"
   }
 }
